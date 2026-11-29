@@ -123,6 +123,7 @@ const i18n = (() => {
       'cta.btn1':  'Solicitar demo',
       'cta.btn2':  'Optimiza tu inventario →',
       'cta.signup': 'Crear cuenta gratis',
+
       /* ── Features page ── */
       'fp.tag':   'Características',
       'fp.title': 'Todo lo que necesitas, en un solo lugar',
@@ -384,7 +385,6 @@ const i18n = (() => {
       'cta.btn1':  'Request demo',
       'cta.btn2':  'Optimize your inventory →',
       'cta.signup': 'Create a free account',
-
 
       /* ── Features page ── */
       'fp.tag':   'Features',
