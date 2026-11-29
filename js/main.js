@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-    /* ── Menú móvil ── */
+  /* ── Menú móvil ── */
   const navbar = document.querySelector('.navbar');
   const navToggle = document.querySelector('.nav-toggle');
   if (navbar && navToggle) {
@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
     document.addEventListener('keydown', e => { if (e.key === 'Escape') setOpen(false); });
     window.addEventListener('resize', () => { if (window.innerWidth > 1024) setOpen(false); });
   }
-  
+
   /* ── Pricing toggle (mensual / anual) ── */
   const toggle = document.getElementById('billingToggle');
   if (toggle) {
