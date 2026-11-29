@@ -8,6 +8,7 @@
   <meta name="keywords" content="gestión de inventario, restaurantes, inteligencia artificial, machine learning, IoT, predicción de demanda, DataBite, StockIA, Perú" />
   <meta name="author" content="DataBite Corp" />
   <meta name="copyright" content="Copyright DataBite Corp 2026" />
+  <link rel="icon" type="image/png" href="assets/img/logo.png" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
@@ -16,22 +17,24 @@
 <nav class="navbar">
   <div class="navbar-container">
     <a class="navbar-logo" href="index.html">
-      <!-- PENDIENTE: reemplazar por <img src="assets/img/logo.png" ...> cuando exista el logo final -->
-      <div class="logo-icon"><span>S</span></div>
-      <span class="logo-name brand-font">StockIA</span>
+      <img class="logo-img" src="assets/img/logo.png" alt="StockIA" height="40" />
     </a>
-    <div class="navbar-links">
+    <div class="navbar-links" id="navbar-links">
       <a href="index.html" data-i18n="nav.home">Inicio</a>
       <a href="features.html" data-i18n="nav.features">Características</a>
       <a href="pricing.html" data-i18n="nav.pricing">Precios</a>
       <a href="about.html" data-i18n="nav.about">Nosotros</a>
+      <a href="https://stockia-webapp.vercel.app/auth/sign-in" class="nav-mobile-only" data-i18n="nav.signin">Iniciar sesión</a>
+      <a href="https://stockia-webapp.vercel.app/auth/sign-up" class="nav-mobile-only nav-mobile-cta" data-i18n="nav.signup">Crear cuenta</a>
     </div>
     <div class="navbar-actions">
       <div class="lang-switcher">
         <button class="lang-btn active" data-lang="es">ES</button>
         <button class="lang-btn" data-lang="en">EN</button>
       </div>
-      <a href="#" class="btn btn-primary btn-sm" data-i18n="nav.demo">Solicitar demo</a>
+      <a href="https://stockia-webapp.vercel.app/auth/sign-in" class="btn btn-outline btn-sm nav-signin" data-i18n="nav.signin">Iniciar sesión</a>
+      <a href="about.html#contacto" class="btn btn-primary btn-sm nav-demo" data-i18n="nav.demo">Solicitar demo</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navbar-links" data-i18n-title="nav.menu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </nav>
@@ -53,7 +56,7 @@
           StockIA aprende de tus ventas históricas, el clima y la afluencia de comensales para decirte qué preparar, cuánto comprar y cuándo actuar — con sensores IoT que cuidan tu cocina las 24 horas.
         </p>
         <div class="hero-btns">
-          <a href="#cta" class="btn btn-accent btn-lg" data-i18n="hero.cta.primary">Optimiza tu inventario →</a>
+          <a href="https://stockia-webapp.vercel.app/auth/sign-up" class="btn btn-accent btn-lg" data-i18n="hero.cta.primary">Optimiza tu inventario →</a>
           <a href="features.html" class="btn btn-outline btn-lg" data-i18n="hero.cta.secondary">Ver cómo funciona</a>
         </div>
         <div class="hero-stats">
@@ -439,6 +442,7 @@
     <p class="section-sub white" data-i18n="cta.sub">Agenda una demo personalizada para tu restaurante. Sin tarjeta de crédito ni compromiso.</p>
     <div class="cta-banner-btns">
       <a href="about.html#contacto" class="btn btn-lg" style="background:white;color:var(--primary);border-color:white;" data-i18n="cta.btn1">Solicitar demo</a>
+      <a href="https://stockia-webapp.vercel.app/auth/sign-up" class="btn btn-lg btn-cta-outline" data-i18n="cta.signup">Crear cuenta gratis</a>
     </div>
   </div>
 </section>
@@ -449,8 +453,7 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <a class="navbar-logo" href="index.html">
-          <div class="logo-icon"><span>S</span></div>
-          <span class="logo-name brand-font">StockIA</span>
+          <img class="logo-img" src="assets/img/logo.png" alt="StockIA" height="40" />
         </a>
         <p class="footer-tagline" data-i18n="ft.tagline">Inventario inteligente para restaurantes que no dejan nada al azar.</p>
       </div>
@@ -470,17 +473,17 @@
       <div>
         <div class="footer-col-title" data-i18n="ft.legal">Legal</div>
         <div class="footer-links-list">
-          <a href="#" data-i18n="ft.terms">Términos</a>
-          <a href="#" data-i18n="ft.privacy">Privacidad</a>
-          <a href="#" data-i18n="ft.support">Soporte</a>
+          <a href="https://stockia-webapp.vercel.app/terms" data-i18n="ft.terms">Términos</a>
+          <a href="https://stockia-webapp.vercel.app/terms" data-i18n="ft.privacy">Privacidad</a>
+          <a href="about.html#contacto" data-i18n="ft.support">Soporte</a>
         </div>
       </div>
     </div>
     <div class="footer-bottom">
       <span class="footer-copy" data-i18n="ft.copy">© 2026 DataBite Corp · Perú</span>
       <div class="footer-legal">
-        <a href="#" data-i18n="ft.terms">Términos</a>
-        <a href="#" data-i18n="ft.privacy">Privacidad</a>
+        <a href="https://stockia-webapp.vercel.app/terms" data-i18n="ft.terms">Términos</a>
+        <a href="https://stockia-webapp.vercel.app/terms" data-i18n="ft.privacy">Privacidad</a>
       </div>
     </div>
   </div>

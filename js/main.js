@@ -13,6 +13,20 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
+  /* ── Menú móvil ── */
+  const navbar = document.querySelector('.navbar');
+  const navToggle = document.querySelector('.nav-toggle');
+  if (navbar && navToggle) {
+    const setOpen = open => {
+      navbar.classList.toggle('open', open);
+      navToggle.setAttribute('aria-expanded', String(open));
+    };
+    navToggle.addEventListener('click', () => setOpen(!navbar.classList.contains('open')));
+    document.querySelectorAll('.navbar-links a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') setOpen(false); });
+    window.addEventListener('resize', () => { if (window.innerWidth > 1024) setOpen(false); });
+  }
+
   /* ── Pricing toggle (mensual / anual) ── */
   const toggle = document.getElementById('billingToggle');
   if (toggle) {
