@@ -13,6 +13,9 @@ const i18n = (() => {
       'nav.about':    'Nosotros',
       'login.tag':    'Iniciar sesión',
       'nav.demo':     'Solicitar demo',
+      'nav.signin':   'Iniciar sesión',
+      'nav.signup':   'Crear cuenta',
+      'nav.menu':     'Abrir menú',
 
       /* ── Hero (index) ── */
       'hero.badge':           'DataBite Corp · Inventario impulsado por IA',
@@ -119,7 +122,7 @@ const i18n = (() => {
       'cta.sub':   'Agenda una demo personalizada para tu restaurante. Sin tarjeta de crédito ni compromiso.',
       'cta.btn1':  'Solicitar demo',
       'cta.btn2':  'Optimiza tu inventario →',
-
+      'cta.signup': 'Crear cuenta gratis',
       /* ── Features page ── */
       'fp.tag':   'Características',
       'fp.title': 'Todo lo que necesitas, en un solo lugar',
@@ -162,7 +165,9 @@ const i18n = (() => {
       'pr.annual':   'Anual',
       'pr.discount': '30% descuento',
       'pr.example':  'Planes de ejemplo — validar precios y features finales con el modelo de negocio del equipo.',
-      'pr.note':     'Sin tarjeta de crédito · Cancela cuando quieras · Precios de ejemplo',
+      'pr.note':     'El plan Esencial no pide tarjeta · Paga los planes con Stripe desde la Web App · Cancela cuando quieras',
+      'pr.login.q':    '¿Ya tienes una cuenta?',
+      'pr.login.link': 'Inicia sesión para cambiar de plan',
       'pr.p1.name': 'Esencial',
       'pr.p1.desc': 'Para restaurantes que recién empiezan a digitalizar su inventario.',
       'pr.p1.f1': 'Hasta 50 insumos',
@@ -269,6 +274,9 @@ const i18n = (() => {
       'nav.about':    'About',
       'login.tag':    'Log in',
       'nav.demo':     'Request demo',
+      'nav.signin':   'Sign in',
+      'nav.signup':   'Create account',
+      'nav.menu':     'Open menu',
 
       /* ── Hero (index) ── */
       'hero.badge':           'DataBite Corp · AI-powered inventory',
@@ -375,6 +383,8 @@ const i18n = (() => {
       'cta.sub':   'Book a personalized demo for your restaurant. No credit card, no commitment.',
       'cta.btn1':  'Request demo',
       'cta.btn2':  'Optimize your inventory →',
+      'cta.signup': 'Create a free account',
+
 
       /* ── Features page ── */
       'fp.tag':   'Features',
@@ -418,7 +428,9 @@ const i18n = (() => {
       'pr.annual':   'Annual',
       'pr.discount': '30% off',
       'pr.example':  'Example plans — validate final pricing and features with the team\'s business model.',
-      'pr.note':     'No credit card required · Cancel anytime · Example pricing',
+      'pr.note':     'The Essential plan needs no card · Pay for the plans with Stripe in the Web App · Cancel anytime',
+      'pr.login.q':    'Already have an account?',
+      'pr.login.link': 'Sign in to change your plan',
       'pr.p1.name': 'Essential',
       'pr.p1.desc': 'For restaurants just starting to digitize their inventory.',
       'pr.p1.f1': 'Up to 50 ingredients',
